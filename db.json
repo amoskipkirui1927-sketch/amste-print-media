@@ -1,0 +1,2201 @@
+{
+  "users": [
+    {
+      "id": "1774785754672-27l7ugogn",
+      "firstName": "Amos",
+      "lastName": "Kipkirui",
+      "email": "chelangatmirriam44@gmail.com",
+      "phone": "0759609778",
+      "password": "MzQxNTUwNDE=",
+      "address": "20400\n345",
+      "addresses": [
+        "20400\n345"
+      ],
+      "createdAt": "2026-03-29T12:02:34.672Z",
+      "lastActive": "2026-03-31T06:21:56.689Z",
+      "suspended": false,
+      "totalSpent": 101430
+    },
+    {
+      "id": "1774857670289-udk7hog4m",
+      "firstName": "Amos",
+      "lastName": "Kipkirui",
+      "email": "amskips23@gmail.com",
+      "phone": "0757435470",
+      "password": "MzQxNTUwNDE=",
+      "address": "20400\n345",
+      "addresses": [
+        "20400\n345"
+      ],
+      "createdAt": "2026-03-30T08:01:10.289Z",
+      "lastActive": "2026-03-31T06:21:39.887Z",
+      "suspended": false,
+      "referredBy": null,
+      "invitedCount": 0,
+      "commissionBalance": 0,
+      "totalSpent": 0,
+      "totalWithdrawn": 0
+    },
+    {
+      "id": "1774861528106-k1clcfex7",
+      "firstName": "Amos",
+      "lastName": "Kipkirui",
+      "email": "amskips238@gmail.com",
+      "phone": "0757435470",
+      "password": "MzQxNTUwNDE=",
+      "address": "20400\n345",
+      "addresses": [
+        "20400\n345"
+      ],
+      "createdAt": "2026-03-30T09:05:28.107Z",
+      "lastActive": "2026-03-31T06:21:17.367Z",
+      "suspended": false,
+      "referredBy": null,
+      "invitedCount": 0,
+      "commissionBalance": 0,
+      "totalSpent": 310,
+      "totalWithdrawn": 0
+    },
+    {
+      "id": "1774865289206-exy7x6v9h",
+      "firstName": "Amos",
+      "lastName": "Kipkirui",
+      "email": "amskips2387@gmail.com",
+      "phone": "0750435470",
+      "password": "MzQxNTUwNDE=",
+      "address": "20400\n345",
+      "addresses": [
+        "20400\n345"
+      ],
+      "createdAt": "2026-03-30T10:08:09.206Z",
+      "lastActive": "2026-03-31T06:20:51.112Z",
+      "suspended": false,
+      "totalSpent": 775
+    },
+    {
+      "id": "1774895483111-3bo0max7b",
+      "firstName": "Henry",
+      "lastName": "Rotich",
+      "email": "amoskipkirui1927@gmail.com",
+      "phone": "0790514539",
+      "password": "MzQxNTUwNDE=",
+      "address": "20400\n345",
+      "addresses": [
+        "20400\n345"
+      ],
+      "createdAt": "2026-03-30T18:31:23.111Z",
+      "lastActive": "2026-03-31T06:20:36.896Z",
+      "suspended": false,
+      "totalSpent": 10100150
+    }
+  ],
+  "orders": [
+    {
+      "id": "1774937890146-jp08si6l9",
+      "customerId": "1774895483111-3bo0max7b",
+      "customerName": "Henry Rotich",
+      "customerEmail": "amoskipkirui1927@gmail.com",
+      "customerPhone": "0790514539",
+      "files": [
+        {
+          "name": "women of owu 3 (1) (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774937890035-649658486.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": 1000000,
+        "allImages": false
+      },
+      "finalCost": 10000000,
+      "amountToPay": 10000000,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-31T06:18:36.133Z",
+      "createdAt": "2026-03-31T06:18:10.146Z",
+      "tracking": {
+        "orderReceived": "2026-03-31T06:18:10.146Z",
+        "adminConfirmed": "2026-03-31T06:18:36.133Z",
+        "completed": "2026-03-31T06:19:20.605Z"
+      },
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-31T06:19:02.676Z",
+      "paidAmount": 10000000
+    },
+    {
+      "id": "1774937718819-j3n06oc6f",
+      "customerId": "1774895483111-3bo0max7b",
+      "customerName": "Henry Rotich",
+      "customerEmail": "amoskipkirui1927@gmail.com",
+      "customerPhone": "0790514539",
+      "files": [
+        {
+          "name": "women of owu 3 (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774937718799-914419901.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": 10000,
+        "allImages": false
+      },
+      "finalCost": 100000,
+      "amountToPay": 100000,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-31T06:15:42.172Z",
+      "createdAt": "2026-03-31T06:15:18.819Z",
+      "tracking": {
+        "orderReceived": "2026-03-31T06:15:18.819Z",
+        "adminConfirmed": "2026-03-31T06:15:42.172Z",
+        "completed": "2026-03-31T06:16:32.071Z"
+      },
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-31T06:16:06.664Z",
+      "paidAmount": 100000
+    },
+    {
+      "id": "1774937070514-sv952hmlx",
+      "customerId": "1774895483111-3bo0max7b",
+      "customerName": "Henry Rotich",
+      "customerEmail": "amoskipkirui1927@gmail.com",
+      "customerPhone": "0790514539",
+      "files": [
+        {
+          "name": "487164272_122127583388638854_8531964577140866981_n (1) (1).jpg",
+          "size": 84238,
+          "type": "image/jpeg",
+          "fileType": "image",
+          "serverPath": "/uploads/1774937070486-821980262.jpg"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": null,
+        "allImages": true
+      },
+      "finalCost": 25,
+      "amountToPay": 25,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-31T06:04:30.514Z",
+      "createdAt": "2026-03-31T06:04:30.514Z",
+      "tracking": {
+        "orderReceived": "2026-03-31T06:04:30.514Z",
+        "adminConfirmed": "2026-03-31T06:04:30.514Z",
+        "completed": "2026-03-31T06:11:43.207Z"
+      },
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-31T06:04:41.238Z",
+      "paidAmount": 25
+    },
+    {
+      "id": "1774936160561-k9n69a92r",
+      "customerId": "1774895483111-3bo0max7b",
+      "customerName": "Henry Rotich",
+      "customerEmail": "amoskipkirui1927@gmail.com",
+      "customerPhone": "0790514539",
+      "files": [
+        {
+          "name": "487164272_122127583388638854_8531964577140866981_n (1) (1).jpg",
+          "size": 84238,
+          "type": "image/jpeg",
+          "fileType": "image",
+          "serverPath": "/uploads/1774936160556-120338918.jpg"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": null,
+        "allImages": true
+      },
+      "finalCost": 25,
+      "amountToPay": 25,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-31T05:49:20.561Z",
+      "createdAt": "2026-03-31T05:49:20.562Z",
+      "tracking": {
+        "orderReceived": "2026-03-31T05:49:20.562Z",
+        "adminConfirmed": "2026-03-31T05:49:20.562Z",
+        "completed": "2026-03-31T06:11:47.812Z"
+      },
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-31T05:49:35.479Z",
+      "paidAmount": 25
+    },
+    {
+      "id": "1774935867392-l126ei7hh",
+      "customerId": "1774895483111-3bo0max7b",
+      "customerName": "Henry Rotich",
+      "customerEmail": "amoskipkirui1927@gmail.com",
+      "customerPhone": "0790514539",
+      "files": [
+        {
+          "name": "Paystack_Merchant_Service_Agreement_1782845.pdf",
+          "size": 390263,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774935867333-545970355.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": 10,
+        "allImages": false
+      },
+      "finalCost": 100,
+      "amountToPay": 100,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-31T06:10:30.359Z",
+      "createdAt": "2026-03-31T05:44:27.392Z",
+      "tracking": {
+        "orderReceived": "2026-03-31T05:44:27.392Z",
+        "adminConfirmed": "2026-03-31T06:10:30.359Z",
+        "completed": "2026-03-31T06:16:36.942Z"
+      },
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-31T06:14:30.407Z",
+      "paidAmount": 100
+    },
+    {
+      "id": "1774894281835-6ggchmcia",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "women of owu 3 (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774894281766-46481353.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": 10,
+        "allImages": false
+      },
+      "finalCost": 100,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T18:11:38.109Z",
+      "createdAt": "2026-03-30T18:11:21.836Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T18:11:21.836Z",
+        "adminConfirmed": "2026-03-30T18:11:38.109Z",
+        "completed": "2026-03-30T18:12:00.267Z"
+      },
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T18:11:48.392Z",
+      "amountToPay": 100
+    },
+    {
+      "id": "1774876325790-ust5q8789",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "487164272_122127583388638854_8531964577140866981_n (1) (1).jpg",
+          "size": 84238,
+          "type": "image/jpeg",
+          "fileType": "image",
+          "serverPath": "/uploads/1774876325789-281504474.jpg"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": null,
+        "allImages": true,
+        "scanning": false,
+        "pageCountForScanning": 0,
+        "bindingCopies": 0,
+        "laminatingCopies": 0
+      },
+      "finalCost": 25,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T13:12:05.791Z",
+      "scanningStatus": "none",
+      "createdAt": "2026-03-30T13:12:05.791Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T13:12:05.791Z",
+        "adminConfirmed": "2026-03-30T13:12:05.791Z",
+        "completed": "2026-03-30T13:12:45.152Z"
+      },
+      "scanFile": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T13:12:25.012Z",
+      "amountToPay": 25
+    },
+    {
+      "id": "1774876232390-biuurwvxt",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "women of owu 3 (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774876232379-195924418.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": 10,
+        "allImages": false,
+        "scanning": false,
+        "pageCountForScanning": 0,
+        "bindingCopies": 0,
+        "laminatingCopies": 0
+      },
+      "status": "awaiting_payment",
+      "paymentStatus": "pending",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T13:10:44.458Z",
+      "scanningStatus": "none",
+      "createdAt": "2026-03-30T13:10:32.390Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T13:10:32.390Z",
+        "adminConfirmed": "2026-03-30T13:10:44.458Z"
+      },
+      "scanFile": null
+    },
+    {
+      "id": "1774873640948-vaqe09eoe",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "women of owu 3 (1) (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774873640940-451940120.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": 10,
+        "allImages": false,
+        "scanning": false,
+        "pageCountForScanning": 0,
+        "bindingCopies": 0,
+        "laminatingCopies": 0
+      },
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T12:28:06.642Z",
+      "scanningStatus": "none",
+      "createdAt": "2026-03-30T12:27:20.948Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T12:27:20.948Z",
+        "adminConfirmed": "2026-03-30T12:28:06.642Z",
+        "completed": "2026-03-30T12:40:37.583Z"
+      },
+      "scanFile": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T12:34:44.367Z"
+    },
+    {
+      "id": "1774873475629-fl0km8lgw",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "undefined (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774873475607-798036104.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": 10,
+        "allImages": false,
+        "scanning": false,
+        "pageCountForScanning": 0,
+        "bindingCopies": 0,
+        "laminatingCopies": 0
+      },
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T12:24:50.028Z",
+      "scanningStatus": "none",
+      "createdAt": "2026-03-30T12:24:35.629Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T12:24:35.629Z",
+        "adminConfirmed": "2026-03-30T12:24:50.028Z",
+        "completed": "2026-03-30T12:25:55.716Z"
+      },
+      "scanFile": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T12:25:17.388Z"
+    },
+    {
+      "id": "1774873441763-vd66f9nro",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "women of owu 3 (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774873441742-387426132.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "finalPageCount": 10,
+        "allImages": false,
+        "scanning": false,
+        "pageCountForScanning": 0,
+        "bindingCopies": 0,
+        "laminatingCopies": 0
+      },
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T12:24:19.868Z",
+      "scanningStatus": "none",
+      "createdAt": "2026-03-30T12:24:01.763Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T12:24:01.763Z",
+        "adminConfirmed": "2026-03-30T12:24:19.868Z",
+        "completed": "2026-03-30T12:25:59.578Z"
+      },
+      "scanFile": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T12:25:41.534Z"
+    },
+    {
+      "id": "1774872562577-fv57r7scc",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "output.pdf",
+          "size": 23329,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774872562575-607535107.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 2,
+        "binding": false,
+        "laminating": false,
+        "scanning": true,
+        "scanPages": 1,
+        "finalPageCount": 1,
+        "allImages": false,
+        "pageCountForScanning": 0,
+        "bindingCopies": 0,
+        "laminatingCopies": 0
+      },
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T12:14:49.754Z",
+      "scanningStatus": "pending",
+      "createdAt": "2026-03-30T12:09:22.577Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T12:09:22.577Z",
+        "adminConfirmed": "2026-03-30T12:14:49.754Z",
+        "completed": "2026-03-30T12:40:43.780Z"
+      },
+      "scanFile": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T12:34:52.707Z"
+    },
+    {
+      "id": "1774869805915-t5a0eih4g",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "women of owu 3 (1) (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774869805904-871729629.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "binding": false,
+        "laminating": false,
+        "scanning": false,
+        "bindingCopies": 0,
+        "laminatingCopies": 0,
+        "pageCountForScanning": 0,
+        "finalPageCount": null,
+        "allImages": false
+      },
+      "finalCost": null,
+      "status": "cancelled",
+      "paymentStatus": "pending",
+      "adminConfirmedPages": false,
+      "adminConfirmedAt": null,
+      "scanningStatus": "none",
+      "createdAt": "2026-03-30T11:23:25.915Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T11:23:25.915Z",
+        "adminConfirmed": null
+      },
+      "scanFile": null
+    },
+    {
+      "id": "1774869758177-xtk4fqqp0",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "output (1).pdf",
+          "size": 23329,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774869758174-48787108.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "binding": false,
+        "laminating": false,
+        "scanning": false,
+        "bindingCopies": 0,
+        "laminatingCopies": 0,
+        "pageCountForScanning": 0,
+        "finalPageCount": null,
+        "allImages": false
+      },
+      "finalCost": null,
+      "status": "cancelled",
+      "paymentStatus": "pending",
+      "adminConfirmedPages": false,
+      "adminConfirmedAt": null,
+      "scanningStatus": "none",
+      "createdAt": "2026-03-30T11:22:38.177Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T11:22:38.177Z",
+        "adminConfirmed": null
+      },
+      "scanFile": null
+    },
+    {
+      "id": "1774869094389-p5cgzufmp",
+      "customerId": "1774865289206-exy7x6v9h",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "amskips2387@gmail.com",
+      "customerPhone": "0750435470",
+      "files": [
+        {
+          "name": "women of owu 3 (1) (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774869094370-676664622.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 5,
+        "binding": false,
+        "laminating": false,
+        "scanning": true,
+        "bindingCopies": 5,
+        "laminatingCopies": 5,
+        "pageCountForScanning": 0,
+        "finalPageCount": 10,
+        "allImages": false,
+        "scanPageCount": 0
+      },
+      "finalCost": 500,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T11:13:45.996Z",
+      "scanningStatus": "pending",
+      "createdAt": "2026-03-30T11:11:34.389Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T11:11:34.389Z",
+        "adminConfirmed": "2026-03-30T11:13:45.996Z",
+        "completed": "2026-03-30T11:17:07.359Z"
+      },
+      "scanFile": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T11:16:52.739Z",
+      "amountToPay": 500
+    },
+    {
+      "id": "1774868294892-q7gwns9hi",
+      "customerId": "1774865289206-exy7x6v9h",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "amskips2387@gmail.com",
+      "customerPhone": "0750435470",
+      "files": [
+        {
+          "name": "487164272_122127583388638854_8531964577140866981_n (1) (1).jpg",
+          "size": 84238,
+          "type": "image/jpeg",
+          "fileType": "image",
+          "serverPath": "/uploads/1774868294889-851852026.jpg"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 1,
+        "binding": false,
+        "laminating": false,
+        "scanning": true,
+        "bindingCopies": 0,
+        "laminatingCopies": 0,
+        "pageCountForScanning": 0,
+        "finalPageCount": null,
+        "allImages": true
+      },
+      "finalCost": 25,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T10:58:14.892Z",
+      "scanningStatus": "pending",
+      "createdAt": "2026-03-30T10:58:14.892Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T10:58:14.892Z",
+        "adminConfirmed": "2026-03-30T10:58:14.892Z",
+        "completed": "2026-03-30T11:02:33.902Z"
+      },
+      "scanFile": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T10:58:32.563Z",
+      "amountToPay": 25
+    },
+    {
+      "id": "1774868188259-u1tquadph",
+      "customerId": "1774865289206-exy7x6v9h",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "amskips2387@gmail.com",
+      "customerPhone": "0750435470",
+      "files": [
+        {
+          "name": "women of owu 3 (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774868188243-616750602.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 1,
+        "binding": false,
+        "laminating": false,
+        "scanning": false,
+        "bindingCopies": 0,
+        "laminatingCopies": 0,
+        "pageCountForScanning": 0,
+        "finalPageCount": 10,
+        "allImages": false,
+        "scanPageCount": 0
+      },
+      "finalCost": 100,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T10:57:24.646Z",
+      "scanningStatus": "none",
+      "createdAt": "2026-03-30T10:56:28.259Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T10:56:28.259Z",
+        "adminConfirmed": "2026-03-30T10:57:24.646Z",
+        "completed": "2026-03-30T11:02:23.625Z"
+      },
+      "scanFile": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T10:59:20.166Z",
+      "amountToPay": 100
+    },
+    {
+      "id": "1774868077179-ma2lpkqvl",
+      "customerId": "1774865289206-exy7x6v9h",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "amskips2387@gmail.com",
+      "customerPhone": "0750435470",
+      "files": [
+        {
+          "name": "women of owu 3 (1) (1).pdf",
+          "size": 1040017,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774868077134-208466939.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 1,
+        "binding": false,
+        "laminating": false,
+        "scanning": true,
+        "bindingCopies": 0,
+        "laminatingCopies": 0,
+        "pageCountForScanning": 0,
+        "finalPageCount": 10,
+        "allImages": false,
+        "scanPageCount": 0
+      },
+      "finalCost": 100,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T10:55:54.048Z",
+      "scanningStatus": "pending",
+      "createdAt": "2026-03-30T10:54:37.180Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T10:54:37.180Z",
+        "adminConfirmed": "2026-03-30T10:55:54.048Z",
+        "completed": "2026-03-30T11:19:21.774Z"
+      },
+      "scanFile": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T11:19:02.877Z",
+      "amountToPay": 100
+    },
+    {
+      "id": "1774867674981-o92xvufi0",
+      "customerId": "1774865289206-exy7x6v9h",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "amskips2387@gmail.com",
+      "customerPhone": "0750435470",
+      "files": [
+        {
+          "name": "ChatGPT Image Mar 29, 2026, 10_22_01 PM.png",
+          "size": 1039684,
+          "type": "image/png",
+          "fileType": "image",
+          "serverPath": "/uploads/1774867674938-654605786.png"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 2,
+        "binding": false,
+        "laminating": false,
+        "scanning": false,
+        "bindingCopies": 0,
+        "laminatingCopies": 0,
+        "pageCountForScanning": 0,
+        "finalPageCount": null,
+        "allImages": true
+      },
+      "finalCost": 50,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T10:47:54.981Z",
+      "scanningStatus": "none",
+      "createdAt": "2026-03-30T10:47:54.981Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T10:47:54.981Z",
+        "adminConfirmed": "2026-03-30T10:47:54.981Z",
+        "completed": "2026-03-30T10:51:31.043Z"
+      },
+      "scanFile": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T10:48:16.018Z",
+      "amountToPay": 50
+    },
+    {
+      "id": "1774864936451-4l4oiw7y4",
+      "customerId": "1774861528106-k1clcfex7",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "amskips238@gmail.com",
+      "customerPhone": "0757435470",
+      "files": [
+        {
+          "name": "output.pdf",
+          "size": 23329,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774864936350-905636882.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "binding": false,
+        "laminating": false,
+        "scanning": true,
+        "bindingCopies": 0,
+        "laminatingCopies": 0,
+        "pageCountForScanning": 0,
+        "finalPageCount": 1,
+        "allImages": false,
+        "scanPageCount": 10
+      },
+      "finalCost": 205,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T10:02:59.231Z",
+      "scanningStatus": "completed",
+      "createdAt": "2026-03-30T10:02:16.451Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T10:02:16.451Z",
+        "adminConfirmed": "2026-03-30T10:02:59.232Z",
+        "completed": "2026-03-30T10:51:44.792Z"
+      },
+      "scanFile": {
+        "name": "Front.png",
+        "serverPath": "/uploads/1774865064778-103429334.png",
+        "uploadedAt": "2026-03-30T10:04:24.882Z"
+      },
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T10:03:24.463Z",
+      "amountToPay": 205
+    },
+    {
+      "id": "1774861656628-menzpdaa3",
+      "customerId": "1774861528106-k1clcfex7",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "amskips238@gmail.com",
+      "customerPhone": "0757435470",
+      "files": [
+        {
+          "name": "Scanned Document1.pdf",
+          "size": 479513,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774861656618-945548391.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "binding": false,
+        "laminating": false,
+        "scanning": true,
+        "bindingCopies": null,
+        "laminatingCopies": null,
+        "pageCountForScanning": 0,
+        "finalPageCount": 1,
+        "allImages": false,
+        "scanningPagesToCount": true
+      },
+      "finalCost": 105,
+      "discountAmount": 0,
+      "appliedVoucher": null,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T09:09:01.307Z",
+      "createdAt": "2026-03-30T09:07:36.628Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T09:07:36.628Z",
+        "adminConfirmed": "2026-03-30T09:09:01.307Z",
+        "completed": "2026-03-30T10:01:01.987Z"
+      },
+      "scanFile": null,
+      "scanningPages": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T10:00:14.403Z",
+      "amountToPay": 105
+    },
+    {
+      "id": "1774859494434-m2zrlun86",
+      "customerId": "1774858895333-aml7rdas3",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "amskips238@gmail.com",
+      "customerPhone": "chelangatmirriam44@gmail.com",
+      "files": [
+        {
+          "name": "Scanned Document2.png",
+          "size": 3765540,
+          "type": "image/png",
+          "fileType": "image",
+          "serverPath": "/uploads/1774859494238-618477920.png"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "binding": false,
+        "laminating": false,
+        "scanning": true,
+        "bindingCopies": null,
+        "laminatingCopies": null,
+        "pageCountForScanning": 0,
+        "finalPageCount": null,
+        "allImages": true,
+        "scanningPagesToCount": true
+      },
+      "finalCost": 25,
+      "discountAmount": 0,
+      "appliedVoucher": null,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T08:31:34.434Z",
+      "createdAt": "2026-03-30T08:31:34.434Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T08:31:34.434Z",
+        "adminConfirmed": "2026-03-30T08:31:34.434Z",
+        "completed": "2026-03-30T08:39:14.138Z"
+      },
+      "scanFile": null,
+      "scanningPages": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T08:31:51.736Z",
+      "amountToPay": 25
+    },
+    {
+      "id": "1774855858420-1no2rrik4",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "Front.png",
+          "size": 1479449,
+          "type": "image/png",
+          "fileType": "image",
+          "serverPath": "/uploads/1774855858349-267198832.png"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 10,
+        "binding": false,
+        "laminating": false,
+        "scanning": false,
+        "bindingCopies": null,
+        "laminatingCopies": null,
+        "pageCountForScanning": 0,
+        "finalPageCount": null,
+        "allImages": true,
+        "scanningPagesToCount": false
+      },
+      "finalCost": 250,
+      "discountAmount": 0,
+      "appliedVoucher": null,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T07:30:58.420Z",
+      "createdAt": "2026-03-30T07:30:58.420Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T07:30:58.420Z",
+        "adminConfirmed": "2026-03-30T07:30:58.420Z",
+        "completed": "2026-03-30T07:32:22.410Z"
+      },
+      "scanFile": null,
+      "scanningPages": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T07:31:27.076Z",
+      "amountToPay": 250
+    },
+    {
+      "id": "1774854821913-jxe2nzj1j",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "Scanned Document.pdf",
+          "size": 833352,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774854821822-544235892.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "binding": false,
+        "laminating": false,
+        "scanning": false,
+        "bindingCopies": null,
+        "laminatingCopies": null,
+        "pageCountForScanning": 0,
+        "finalPageCount": 10,
+        "allImages": false,
+        "scanningPagesToCount": false
+      },
+      "finalCost": 50,
+      "discountAmount": 0,
+      "appliedVoucher": null,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T07:29:31.221Z",
+      "createdAt": "2026-03-30T07:13:41.913Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T07:13:41.913Z",
+        "adminConfirmed": "2026-03-30T07:29:31.221Z",
+        "completed": "2026-03-30T07:32:31.120Z"
+      },
+      "scanFile": null,
+      "scanningPages": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T07:31:41.064Z",
+      "amountToPay": 50
+    },
+    {
+      "id": "1774852994524-63sqmnema",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "GroupCim360.pdf",
+          "size": 1444576,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774852994494-182661369.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "binding": false,
+        "laminating": false,
+        "scanning": false,
+        "bindingCopies": null,
+        "laminatingCopies": null,
+        "pageCountForScanning": 0,
+        "finalPageCount": 1,
+        "allImages": false,
+        "scanningPagesToCount": false
+      },
+      "finalCost": 5,
+      "discountAmount": 0,
+      "appliedVoucher": null,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T07:29:38.587Z",
+      "createdAt": "2026-03-30T06:43:14.524Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T06:43:14.524Z",
+        "adminConfirmed": "2026-03-30T07:29:38.587Z",
+        "completed": "2026-03-30T07:32:34.951Z"
+      },
+      "scanFile": null,
+      "scanningPages": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T07:31:35.421Z",
+      "amountToPay": 5
+    },
+    {
+      "id": "1774850376382-0cpfzgejr",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "Scanned Document.pdf",
+          "size": 833352,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774850376348-305894323.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "bw",
+        "layout": "single",
+        "copies": 1,
+        "binding": true,
+        "laminating": false,
+        "scanning": true,
+        "bindingCopies": 1,
+        "laminatingCopies": null,
+        "pageCountForScanning": 0,
+        "finalPageCount": 1000,
+        "allImages": false,
+        "scanningPagesToCount": true
+      },
+      "finalCost": 1000,
+      "discountAmount": 0,
+      "appliedVoucher": null,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T06:31:31.212Z",
+      "createdAt": "2026-03-30T05:59:36.382Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T05:59:36.382Z",
+        "adminConfirmed": "2026-03-30T06:31:31.212Z",
+        "completed": "2026-03-30T06:35:06.116Z"
+      },
+      "scanFile": null,
+      "scanningPages": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T06:31:56.109Z",
+      "amountToPay": 1000
+    },
+    {
+      "id": "1774849941803-je2ffqh6o",
+      "customerId": "1774785754672-27l7ugogn",
+      "customerName": "Amos Kipkirui",
+      "customerEmail": "chelangatmirriam44@gmail.com",
+      "customerPhone": "0759609778",
+      "files": [
+        {
+          "name": "Scanned Document.pdf",
+          "size": 833352,
+          "type": "application/pdf",
+          "fileType": "document",
+          "serverPath": "/uploads/1774849941728-787129049.pdf"
+        }
+      ],
+      "settings": {
+        "paperSize": "A4",
+        "printType": "color",
+        "layout": "single",
+        "copies": 100,
+        "binding": false,
+        "laminating": false,
+        "scanning": false,
+        "bindingCopies": null,
+        "laminatingCopies": null,
+        "pageCountForScanning": 0,
+        "finalPageCount": 100,
+        "allImages": false,
+        "scanningPagesToCount": false
+      },
+      "finalCost": 100000,
+      "discountAmount": 0,
+      "appliedVoucher": null,
+      "status": "completed",
+      "paymentStatus": "completed",
+      "adminConfirmedPages": true,
+      "adminConfirmedAt": "2026-03-30T05:52:58.884Z",
+      "createdAt": "2026-03-30T05:52:21.803Z",
+      "tracking": {
+        "orderReceived": "2026-03-30T05:52:21.803Z",
+        "adminConfirmed": "2026-03-30T05:52:58.884Z",
+        "completed": "2026-03-30T05:54:28.183Z"
+      },
+      "scanFile": null,
+      "scanningPages": null,
+      "mpesaNumber": "0757435470",
+      "paymentDate": "2026-03-30T05:53:22.868Z",
+      "amountToPay": 100000
+    }
+  ],
+  "messages": [
+    {
+      "id": "1774848112778-r5wc55c8y",
+      "senderId": "admin",
+      "senderType": "admin",
+      "recipientId": "1774785754672-27l7ugogn",
+      "recipientType": "customer",
+      "content": "Hello everyone",
+      "createdAt": "2026-03-30T05:21:52.778Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774857700913-sbr967oy6",
+      "senderId": "1774857670289-udk7hog4m",
+      "senderType": "customer",
+      "recipientId": "admin",
+      "recipientType": "admin",
+      "content": "Amste",
+      "createdAt": "2026-03-30T08:01:40.913Z",
+      "read": true,
+      "deletedBy": [
+        "admin"
+      ]
+    },
+    {
+      "id": "1774868921672-psbrs1g5g",
+      "senderId": "admin",
+      "senderType": "admin",
+      "recipientId": "1774785754672-27l7ugogn",
+      "recipientType": "customer",
+      "content": "hey",
+      "createdAt": "2026-03-30T11:08:41.672Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774868921673-z5igi5ovr",
+      "senderId": "admin",
+      "senderType": "admin",
+      "recipientId": "1774857670289-udk7hog4m",
+      "recipientType": "customer",
+      "content": "hey",
+      "createdAt": "2026-03-30T11:08:41.674Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774868921678-sjx6ng5bd",
+      "senderId": "admin",
+      "senderType": "admin",
+      "recipientId": "1774861528106-k1clcfex7",
+      "recipientType": "customer",
+      "content": "hey",
+      "createdAt": "2026-03-30T11:08:41.678Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774868921679-sjxmgx5hx",
+      "senderId": "admin",
+      "senderType": "admin",
+      "recipientId": "1774865289206-exy7x6v9h",
+      "recipientType": "customer",
+      "content": "hey",
+      "createdAt": "2026-03-30T11:08:41.679Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774868959204-8zr6vdjz2",
+      "senderId": "1774865289206-exy7x6v9h",
+      "senderType": "customer",
+      "recipientId": "admin",
+      "recipientType": "admin",
+      "content": "Yes",
+      "createdAt": "2026-03-30T11:09:19.204Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774872453952-lc9xg455r",
+      "senderId": "1774785754672-27l7ugogn",
+      "senderType": "customer",
+      "recipientId": "admin",
+      "recipientType": "admin",
+      "content": "Hey",
+      "createdAt": "2026-03-30T12:07:33.952Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774895664962-rb8py29je",
+      "senderId": "admin",
+      "senderType": "admin",
+      "recipientId": "1774785754672-27l7ugogn",
+      "recipientType": "customer",
+      "content": "Hello",
+      "createdAt": "2026-03-30T18:34:24.962Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774895664963-v9f3gss5h",
+      "senderId": "admin",
+      "senderType": "admin",
+      "recipientId": "1774857670289-udk7hog4m",
+      "recipientType": "customer",
+      "content": "Hello",
+      "createdAt": "2026-03-30T18:34:24.963Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774895664963-0pc7nq1nk",
+      "senderId": "admin",
+      "senderType": "admin",
+      "recipientId": "1774861528106-k1clcfex7",
+      "recipientType": "customer",
+      "content": "Hello",
+      "createdAt": "2026-03-30T18:34:24.963Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774895664964-tuh606zod",
+      "senderId": "admin",
+      "senderType": "admin",
+      "recipientId": "1774865289206-exy7x6v9h",
+      "recipientType": "customer",
+      "content": "Hello",
+      "createdAt": "2026-03-30T18:34:24.964Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774895731278-o19b2id21",
+      "senderId": "1774895483111-3bo0max7b",
+      "senderType": "customer",
+      "recipientId": "admin",
+      "recipientType": "admin",
+      "content": "hello",
+      "createdAt": "2026-03-30T18:35:31.278Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774895873351-jhm15nhvx",
+      "senderId": "admin",
+      "senderType": "admin",
+      "recipientId": "1774895483111-3bo0max7b",
+      "recipientType": "customer",
+      "content": "yes",
+      "createdAt": "2026-03-30T18:37:53.352Z",
+      "read": true,
+      "deletedBy": []
+    },
+    {
+      "id": "1774935933490-3uel0muni",
+      "senderId": "1774895483111-3bo0max7b",
+      "senderType": "customer",
+      "recipientId": "admin",
+      "recipientType": "admin",
+      "content": "How're you doing",
+      "createdAt": "2026-03-31T05:45:33.490Z",
+      "read": true,
+      "deletedBy": []
+    }
+  ],
+  "notifications": [
+    {
+      "id": "1774847150314-8ij6tc3ok",
+      "userId": "1774800151431-scsrstig0",
+      "title": "Order COMPLETED",
+      "message": "Your order #776dtesi is now completed.",
+      "read": true,
+      "createdAt": "2026-03-30T05:05:50.314Z"
+    },
+    {
+      "id": "1774847252840-9ntny8urd",
+      "userId": "1774800151431-scsrstig0",
+      "title": "Order COMPLETED",
+      "message": "Your order #9hjeefiz is now completed.",
+      "read": true,
+      "createdAt": "2026-03-30T05:07:32.840Z"
+    },
+    {
+      "id": "1774850002870-ig5m387jf",
+      "userId": "1774785754672-27l7ugogn",
+      "title": "Voucher Awarded!",
+      "message": "You've earned a Ksh 5000 voucher for spending over Ksh 2000!",
+      "read": false,
+      "createdAt": "2026-03-30T05:53:22.870Z"
+    },
+    {
+      "id": "1774850068183-9edfbr2kx",
+      "userId": "1774785754672-27l7ugogn",
+      "title": "Order COMPLETED",
+      "message": "Your order #e2ffqh6o is now completed.",
+      "read": false,
+      "createdAt": "2026-03-30T05:54:28.183Z"
+    },
+    {
+      "id": "1774852506117-p2z6b0qnq",
+      "userId": "1774785754672-27l7ugogn",
+      "title": "Order COMPLETED",
+      "message": "Your order #cpfzgejr is now completed.",
+      "read": false,
+      "createdAt": "2026-03-30T06:35:06.117Z"
+    },
+    {
+      "id": "1774855942411-3gl0kq7hf",
+      "userId": "1774785754672-27l7ugogn",
+      "title": "Order COMPLETED",
+      "message": "Your order #no2rrik4 is now completed.",
+      "read": false,
+      "createdAt": "2026-03-30T07:32:22.411Z"
+    },
+    {
+      "id": "1774855951122-2mmgwzium",
+      "userId": "1774785754672-27l7ugogn",
+      "title": "Order COMPLETED",
+      "message": "Your order #xe2nzj1j is now completed.",
+      "read": false,
+      "createdAt": "2026-03-30T07:32:31.122Z"
+    },
+    {
+      "id": "1774855954952-3pl72zwmn",
+      "userId": "1774785754672-27l7ugogn",
+      "title": "Order COMPLETED",
+      "message": "Your order #3sqmnema is now completed.",
+      "read": false,
+      "createdAt": "2026-03-30T07:32:34.952Z"
+    },
+    {
+      "id": "1774859061454-pi8ysgk7a",
+      "userId": "1774858895333-aml7rdas3",
+      "title": "Order COMPLETED",
+      "message": "Your order #4cz6vilc is now completed.",
+      "read": false,
+      "createdAt": "2026-03-30T08:24:21.454Z"
+    },
+    {
+      "id": "1774859954139-ovub7uklb",
+      "userId": "1774858895333-aml7rdas3",
+      "title": "Order COMPLETED",
+      "message": "Your order #2zrlun86 is now completed.",
+      "read": false,
+      "createdAt": "2026-03-30T08:39:14.140Z"
+    },
+    {
+      "id": "1774864814408-bvzstzluz",
+      "userId": "1774861528106-k1clcfex7",
+      "message": "Payment of Ksh 105 received for order #enzpdaa3. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T10:00:14.408Z"
+    },
+    {
+      "id": "1774864861996-gwjewgwiq",
+      "userId": "1774861528106-k1clcfex7",
+      "message": "Your order #enzpdaa3 has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:01:01.996Z"
+    },
+    {
+      "id": "1774864936453-xaqm2ch4y",
+      "userId": "1774861528106-k1clcfex7",
+      "message": "Your order #l4oiw7y4 has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:02:16.453Z"
+    },
+    {
+      "id": "1774864979234-58clwdduv",
+      "userId": "1774861528106-k1clcfex7",
+      "message": "Your order #l4oiw7y4 has been reviewed. Final cost: Ksh 205. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:02:59.234Z"
+    },
+    {
+      "id": "1774865004465-crxesz5ks",
+      "userId": "1774861528106-k1clcfex7",
+      "message": "Payment of Ksh 205 received for order #l4oiw7y4. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T10:03:24.465Z"
+    },
+    {
+      "id": "1774865035118-mvy1ra2cc",
+      "userId": "1774861528106-k1clcfex7",
+      "message": "We are now scanning your documents for order #l4oiw7y4.",
+      "type": "scanning",
+      "read": false,
+      "createdAt": "2026-03-30T10:03:55.118Z"
+    },
+    {
+      "id": "1774865059975-lvvrcimu8",
+      "userId": "1774861528106-k1clcfex7",
+      "message": "Your scanned documents for order #l4oiw7y4 are ready for download.",
+      "type": "scanning",
+      "read": false,
+      "createdAt": "2026-03-30T10:04:19.975Z"
+    },
+    {
+      "id": "1774865064883-lwjbg2z8m",
+      "userId": "1774861528106-k1clcfex7",
+      "message": "Scanned files for order #l4oiw7y4 are now available for download.",
+      "type": "scanning",
+      "read": false,
+      "createdAt": "2026-03-30T10:04:24.883Z"
+    },
+    {
+      "id": "1774867675024-q2xwm88re",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #92xvufi0 has been submitted. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:47:55.024Z"
+    },
+    {
+      "id": "1774867696020-k76q2j8l2",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Payment of Ksh 50 received for order #92xvufi0. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T10:48:16.020Z"
+    },
+    {
+      "id": "1774867891045-k4o8mcms1",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #92xvufi0 has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:51:31.045Z"
+    },
+    {
+      "id": "1774867904793-tyckf4oq5",
+      "userId": "1774861528106-k1clcfex7",
+      "message": "Your order #l4oiw7y4 has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:51:44.793Z"
+    },
+    {
+      "id": "1774868077181-ctggwvddl",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #a2lpkqvl has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:54:37.181Z"
+    },
+    {
+      "id": "1774868154049-t2x8bqrng",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #a2lpkqvl has been reviewed. Final cost: Ksh 100. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:55:54.049Z"
+    },
+    {
+      "id": "1774868188260-tc0ebjmty",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #1tquadph has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:56:28.260Z"
+    },
+    {
+      "id": "1774868244648-p1mzw6u0z",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #1tquadph has been reviewed. Final cost: Ksh 100. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:57:24.648Z"
+    },
+    {
+      "id": "1774868294894-1f7jqk217",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #7gwns9hi has been submitted. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T10:58:14.894Z"
+    },
+    {
+      "id": "1774868312566-jummua227",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Payment of Ksh 25 received for order #7gwns9hi. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T10:58:32.566Z"
+    },
+    {
+      "id": "1774868360168-33cdvarn1",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Payment of Ksh 100 received for order #1tquadph. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T10:59:20.168Z"
+    },
+    {
+      "id": "1774868543626-b0opey468",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #1tquadph has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T11:02:23.626Z"
+    },
+    {
+      "id": "1774868553902-xaim1s0z5",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #7gwns9hi has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T11:02:33.903Z"
+    },
+    {
+      "id": "1774868921672-3iu9uxngi",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Broadcast message: hey...",
+      "type": "message",
+      "read": false,
+      "createdAt": "2026-03-30T11:08:41.672Z"
+    },
+    {
+      "id": "1774868921674-q3vzqce8k",
+      "userId": "1774857670289-udk7hog4m",
+      "message": "Broadcast message: hey...",
+      "type": "message",
+      "read": false,
+      "createdAt": "2026-03-30T11:08:41.674Z"
+    },
+    {
+      "id": "1774868921678-jqwfqrbfl",
+      "userId": "1774861528106-k1clcfex7",
+      "message": "Broadcast message: hey...",
+      "type": "message",
+      "read": false,
+      "createdAt": "2026-03-30T11:08:41.678Z"
+    },
+    {
+      "id": "1774868921679-tgvrn1b2b",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Broadcast message: hey...",
+      "type": "message",
+      "read": false,
+      "createdAt": "2026-03-30T11:08:41.679Z"
+    },
+    {
+      "id": "1774869094390-32qn2vfxs",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #5cgzufmp has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T11:11:34.390Z"
+    },
+    {
+      "id": "1774869225997-vk9ck4bl8",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #5cgzufmp has been reviewed. Final cost: Ksh 500. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T11:13:45.997Z"
+    },
+    {
+      "id": "1774869412742-4wwqymz2y",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Payment of Ksh 500 received for order #5cgzufmp. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T11:16:52.742Z"
+    },
+    {
+      "id": "1774869427367-omcxav3p1",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #5cgzufmp has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T11:17:07.367Z"
+    },
+    {
+      "id": "1774869542879-eeh698mi5",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Payment of Ksh 100 received for order #a2lpkqvl. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T11:19:02.879Z"
+    },
+    {
+      "id": "1774869561777-j0317fs8g",
+      "userId": "1774865289206-exy7x6v9h",
+      "message": "Your order #a2lpkqvl has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T11:19:21.777Z"
+    },
+    {
+      "id": "1774869758178-utguklebt",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #tk4fqqp0 has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T11:22:38.178Z"
+    },
+    {
+      "id": "1774869777978-5kvt8vtm3",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #tk4fqqp0 has been cancelled.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T11:22:57.978Z"
+    },
+    {
+      "id": "1774869805918-er89t2xvt",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #5a0eih4g has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T11:23:25.918Z"
+    },
+    {
+      "id": "1774869818644-taqpu905s",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #5a0eih4g has been cancelled.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T11:23:38.644Z"
+    },
+    {
+      "id": "1774872562578-6i69937mu",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #v57r7scc has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:09:22.578Z"
+    },
+    {
+      "id": "1774872889755-qu2j3vg02",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #v57r7scc has been reviewed. Final cost: Ksh undefined. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:14:49.755Z"
+    },
+    {
+      "id": "1774873441766-prnto4b7x",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #d66f9nro has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:24:01.766Z"
+    },
+    {
+      "id": "1774873459871-fz2nmdrw8",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #d66f9nro has been reviewed. Final cost: Ksh undefined. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:24:19.871Z"
+    },
+    {
+      "id": "1774873475630-60tmn54rm",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #l0km8lgw has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:24:35.630Z"
+    },
+    {
+      "id": "1774873490029-1989dfr6i",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #l0km8lgw has been reviewed. Final cost: Ksh undefined. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:24:50.029Z"
+    },
+    {
+      "id": "1774873517391-tdqnbgxgy",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Payment of Ksh undefined received for order #l0km8lgw. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T12:25:17.391Z"
+    },
+    {
+      "id": "1774873541535-xqyddleda",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Payment of Ksh undefined received for order #d66f9nro. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T12:25:41.535Z"
+    },
+    {
+      "id": "1774873555718-helz6rsj2",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #l0km8lgw has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:25:55.719Z"
+    },
+    {
+      "id": "1774873559580-j8cvglzk5",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #d66f9nro has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:25:59.580Z"
+    },
+    {
+      "id": "1774873640949-tzvbdc8k8",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #aqe09eoe has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:27:20.949Z"
+    },
+    {
+      "id": "1774873686643-hiek68mwu",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #aqe09eoe has been reviewed. Final cost: Ksh undefined. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:28:06.643Z"
+    },
+    {
+      "id": "1774874084371-mh8bpv921",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Payment of Ksh undefined received for order #aqe09eoe. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T12:34:44.371Z"
+    },
+    {
+      "id": "1774874092709-q35uo6c8m",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Payment of Ksh undefined received for order #v57r7scc. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T12:34:52.709Z"
+    },
+    {
+      "id": "1774874437586-ml9i9yllv",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #aqe09eoe has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:40:37.586Z"
+    },
+    {
+      "id": "1774874443787-plvio2exh",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #v57r7scc has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T12:40:43.787Z"
+    },
+    {
+      "id": "1774876232392-sn5fslk9k",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #iuurwvxt has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T13:10:32.392Z"
+    },
+    {
+      "id": "1774876244459-692k4v3zk",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #iuurwvxt has been reviewed. Final cost: Ksh undefined. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T13:10:44.459Z"
+    },
+    {
+      "id": "1774876325791-4r8k1ja6a",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #st5q8789 has been submitted. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T13:12:05.791Z"
+    },
+    {
+      "id": "1774876345016-o5s61rkxr",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Payment of Ksh 25 received for order #st5q8789. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T13:12:25.016Z"
+    },
+    {
+      "id": "1774876365153-6hadqd6g5",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #st5q8789 has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T13:12:45.153Z"
+    },
+    {
+      "id": "1774894281841-wn4f2kdf3",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #ggchmcia has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T18:11:21.841Z"
+    },
+    {
+      "id": "1774894298110-yex0ecmra",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #ggchmcia has been reviewed. Final cost: Ksh 100. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T18:11:38.110Z"
+    },
+    {
+      "id": "1774894308394-6acjp44ys",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Payment of Ksh 100 received for order #ggchmcia. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-30T18:11:48.394Z"
+    },
+    {
+      "id": "1774894320268-9r4bd4t61",
+      "userId": "1774785754672-27l7ugogn",
+      "message": "Your order #ggchmcia has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-30T18:12:00.269Z"
+    },
+    {
+      "id": "1774935867403-0vepxhsos",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #126ei7hh has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T05:44:27.403Z"
+    },
+    {
+      "id": "1774936160563-6r74u73ty",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #9n69a92r has been submitted. Please complete payment of Ksh 25.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T05:49:20.563Z"
+    },
+    {
+      "id": "1774936175486-tcozvyyma",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Payment of Ksh 25 received for order #9n69a92r. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-31T05:49:35.486Z"
+    },
+    {
+      "id": "1774937070517-ih1b0vyr1",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #v952hmlx has been submitted. Please complete payment of Ksh 25.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:04:30.517Z"
+    },
+    {
+      "id": "1774937081240-fswemjqbr",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Payment of Ksh 25 received for order #v952hmlx. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-31T06:04:41.240Z"
+    },
+    {
+      "id": "1774937430363-o5flhzanw",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #126ei7hh has been reviewed. Final cost: Ksh 100. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:10:30.363Z"
+    },
+    {
+      "id": "1774937503210-tk71in1s9",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #v952hmlx has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:11:43.210Z"
+    },
+    {
+      "id": "1774937507814-njzdhrx8y",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #9n69a92r has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:11:47.814Z"
+    },
+    {
+      "id": "1774937670420-c0wvmkcn8",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Payment of Ksh 100 received for order #126ei7hh. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-31T06:14:30.420Z"
+    },
+    {
+      "id": "1774937718822-s34sj9lts",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #3n06oc6f has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:15:18.822Z"
+    },
+    {
+      "id": "1774937742174-k2hdmv534",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #3n06oc6f has been reviewed. Final cost: Ksh 100000. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:15:42.174Z"
+    },
+    {
+      "id": "1774937766668-n4qn0wn7o",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Payment of Ksh 100000 received for order #3n06oc6f. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-31T06:16:06.668Z"
+    },
+    {
+      "id": "1774937792072-rx36r1cjk",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #3n06oc6f has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:16:32.072Z"
+    },
+    {
+      "id": "1774937796944-8wgqi7li7",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #126ei7hh has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:16:36.945Z"
+    },
+    {
+      "id": "1774937890150-yrerleudk",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #p08si6l9 has been submitted and is pending admin review.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:18:10.150Z"
+    },
+    {
+      "id": "1774937916135-pg09464hm",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #p08si6l9 has been reviewed. Final cost: Ksh 10000000. Please complete payment.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:18:36.135Z"
+    },
+    {
+      "id": "1774937942679-qsm4lovj2",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Payment of Ksh 10000000 received for order #p08si6l9. We will start processing soon.",
+      "type": "payment",
+      "read": false,
+      "createdAt": "2026-03-31T06:19:02.679Z"
+    },
+    {
+      "id": "1774937960607-0orrtjgva",
+      "userId": "1774895483111-3bo0max7b",
+      "message": "Your order #p08si6l9 has been completed. Thank you!",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-03-31T06:19:20.607Z"
+    }
+  ],
+  "vouchers": [
+    {
+      "id": "v1",
+      "code": "WELCOME10",
+      "description": "10% off first order",
+      "type": "percentage",
+      "discount": 10,
+      "expiresAt": "2026-04-28T11:26:01.230Z",
+      "usageLimit": 100,
+      "usedCount": 0,
+      "active": true
+    },
+    {
+      "id": "1774850002869-bta7ny2gp",
+      "userId": "1774785754672-27l7ugogn",
+      "code": "SPEND-1774850002869-gogn",
+      "description": "Spending voucher: 5% of Ksh 100000",
+      "type": "fixed",
+      "discount": 5000,
+      "balance": 5000,
+      "expiresAt": "2026-06-28T05:53:22.869Z",
+      "active": true,
+      "createdAt": "2026-03-30T05:53:22.869Z"
+    }
+  ],
+  "pricing": {
+    "blackWhite": 5,
+    "color": 10,
+    "imagePrint": 25,
+    "binding": 50,
+    "laminating": 30,
+    "scanning": 10
+  },
+  "expenses": []
+}
